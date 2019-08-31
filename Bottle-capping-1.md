@@ -1,5 +1,5 @@
-Handheld bottle capping# 
-# 
+# Handheld bottle capping
+
 Tightens Caps from 10mm - 130mm
 Torque Range 0 - 200 inch lbs.
 Push-to-Start
