@@ -1,7 +1,4 @@
- 
-
-
-# CASE STUDY
+ # CASE STUDY
 | SR.NO | QUESTIONS | ANSWERS | O/F/C |
 |--|--|--|--|
 | 1 | portable or table mounted | portable | o |
