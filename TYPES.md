@@ -1,4 +1,5 @@
-# THERE ARE THREE TYPES OF BOTTLE CAPPING MACHINES 
+# Types of bottle capping machine
+## There are three types of bottle capping machine
 * MANUAL
 * SEMI AUTOMATIC
 * AUTOMATIC
