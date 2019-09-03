@@ -18,7 +18,7 @@
 | 15 | what should be the durability | min of 3 hrs | c | 
 | 16 | should the machine work with low noise? | Yes | f |
 | 17 | power consumption should be low , medium or high? | medium | o |
-| 18 | Maintenance | low maintenance| c |
+| 18 | Maintenance | low maintenance| o |
 | 19 | accessable with cellphone or no | yes, accessable | f |
  ## PCC (PAIR WISE COMPARISON CHART )
 | Goals | durability | affordable | safety | user friendly | score |
@@ -34,7 +34,8 @@
 | 2 | semi automatic |
 | 3 | electricity |
 | 4 | as light as possible |
- 
+| 5 | medium power consumption |
+| 6 | low maintenance |
 ## 1.2 CONSTRAINTS
 | SL.NO | CONSTRAINTS |
 |--|--|
