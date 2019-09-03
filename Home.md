@@ -1,3 +1,6 @@
+# What is a bottle capping machine
+Bottle capping machines are used to secure caps on bottles of various shapes and size.
+![](https://upload.wikimedia.org/wikipedia/commons/2/25/Lemp_Bottle_Corking_Machine.jpg)
 
 # How does a capping machine work?
 When the chuck contacts the cap, the chuck is pushed up slightly into the capping motor which starts the capping motor. The capping motor tightens the cap in less than a second and then automatically shuts off; it is like a pulse.
@@ -10,6 +13,3 @@ A bottle capping chuck is a tool that is attached to a capping machine that enab
 
 Since the chuck plays an essential and important role in the capping process, it is important that you choose the correct size and type of chuck to tighten your cap.
 
-# WHAT IS A BOTTLE CAPPING MACHINE
-Bottle capping machines are used to secure caps on bottles of various shapes and size.
-![](https://upload.wikimedia.org/wikipedia/commons/2/25/Lemp_Bottle_Corking_Machine.jpg)
