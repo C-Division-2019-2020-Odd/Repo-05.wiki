@@ -51,6 +51,8 @@
 | 2 | identifying the bottle |
 | 3 | indication the lowering process |
 | 4 | indication of the completion of the process |
+| 5 | low noise |
+| 6 | cellphone accessable |
 
  ###  PROBLEM DEFINITION 
  
