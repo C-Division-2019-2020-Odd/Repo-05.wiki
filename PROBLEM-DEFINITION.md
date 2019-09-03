@@ -37,7 +37,7 @@
 | 1 | min 4 bottles |
 | 2 | materials available in lab |
 | 3 | 500 ml bottle | 
-| 4 | l-2,b-1.5,h-15 (ft) |
+| 4 | L-2,B-1.5,H-15 (ft) |
 | 5 | 4000rs |
 
 ## 1.3 FUNCTIONS 
@@ -45,7 +45,7 @@
 |--|--|
 | 1 | indication of capping |
 | 2 | identifying the bottle |
-| 3 | identifying the lowering process |
+| 3 | indication the lowering process |
 | 4 | indication of the completion of the process |
 
  ###  PROBLEM DEFINITION 
