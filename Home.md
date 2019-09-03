@@ -26,4 +26,19 @@ Most spindle cappers will use three or four sets of spindle wheels to tighten do
 
 Changeover on the capping machine will normally consist of simple hand adjustments to the cap chute, the height and width of the spindle wheels and gripper belts and some adjustment to the elevator or bowl.  In some cases, where a wide variety of caps are being run on one machine, some tool based changes may be necessary, such as changing out a stabilizer or adding a second gripper belt.  
 
+# Types of bottle capping machine
+## There are three types of bottle capping machine
+* MANUAL
+* SEMI AUTOMATIC
+* AUTOMATIC
+## Cap types include:
+* child-resistant closures.
+* cork caps.
+* crimp flutes.
+* press-on closures.
+* screw caps.
+* tamper-proof seals.
+* tear-off caps.
+
+
 
