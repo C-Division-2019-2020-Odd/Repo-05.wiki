@@ -1,58 +1,60 @@
+ 
+
+
 # CASE STUDY
 | SR.NO | QUESTIONS | ANSWERS | O/F/C |
 |--|--|--|--|
-| 1 | PORTABLE OR TABLE MOUNTED | PORTABLE | O |
-| 2 | WHAT KIND OF MATERIALS SHOULD BE USED | MATERIALS AVAILABLE IN THE LAB PROVIDED | C |
-| 3 | MACHINE SHOULD BE AUTOMATIC SEMI-AUTOMATIC OR MANUAL | SEMI AUTOMATIC | O |
-| 4 | TIME DURATION FOR PREPARING THE MACHINE | WITHIN 2 MONTHS | C |
-| 5 | WHAT SHOULD BE THE SIZE OF THE MACHINE | L-2 FT,B-1.5 FT,H-1.5 FT | C |
-| 6 | HOW MANY BOTTLES SHOULD CAPPED PER MINUTE | MAXIMUM BOTTLES PER MIN  | O |
-| 7 | WHAT SHOULD BE THE SIZE OF THE BOTTLE | 500 ML | C |
-| 8 | SHOULD THE MACHINE INDICATE THE PROCESS | YES | F |
-| 9 | SHOULD THE MACHINE WORK ON ELECTRICITY OR BATTERY | ELECTRICITY | O |
-| 10 | WHAT SHOULD BE THE WEIGHT OF THE MACHINE | AS LIGHT AS POSSIBLE | O |
-| 11 | WHAT SHOULD BE THE BUDGET OF THE MACHINE | 4000 RS | C |
-| 12 | HOW MANY TYPES OF BOTTLE CAPS WITH RESPECT TO SIZE | ONE | C |
-| 13 | IN WHAT KIND OF PLACES CAN THE MACHINE BE USED | HOME | O |
-| 14 | FIBER  BODY OR METAL BODY | FIBER BODY | O |
-| 15 | WHAT SHOULD BE THE DURABILITY | MIN OF 3 HRS | C | 
+| 1 | portable or table mounted | portable | o |
+| 2 | what kind of materials should be used | materials available in the lab provided | c |
+| 3 | machine should be automatic semi-automatic or manual | semi automatic | o |
+| 4 | time duration for preparing the machine | within 2 months | c |
+| 5 | what should be the size of the machine | l-2 ft,b-1.5 ft,h-1.5 ft | c |
+| 6 | how many bottles should capped per minute | maximum bottles per min  | o |
+| 7 | what should be the size of the bottle | 500 ml | c |
+| 8 | should the machine indicate the process | yes | f |
+| 9 | should the machine work on electricity or battery | electricity | o |
+| 10 | what should be the weight of the machine | as light as possible | o |
+| 11 | what should be the budget of the machine | 4000 rs | c |
+| 12 | how many types of bottle caps with respect to size | one | c |
+| 13 | in what kind of places can the machine be used | home | o |
+| 14 | fiber  body or metal body | fiber body | o |
+| 15 | what should be the durability | min of 3 hrs | c | 
  ## PCC (PAIR WISE COMPARISON CHART )
-| GOALS | DURABILITY | AFFORDABLE | SAFETY | USER FRIENDLY | SCORE |
+| Goals | durability | affordable | safety | user friendly | score |
 |--|--|--|--|--|--|
-| DURABILITY | *** | 1 |  1 | 1 | 3 | 
-| AFFORDABLE | 0 | *** | 1 | 1 | 2 |
-| SAFETY | 0 | 0 | *** | 0 | 1 | 1 | 
-| USER FRIENDLY | 0 | 0 | 0 | *** | 0 |
+| durability | *** | 1 |  1 | 1 | 3 | 
+| affordable | 0 | *** | 1 | 1 | 2 |
+| safety | 0 | 0 | *** | 0 | 1 | 1 | 
+| user friendly | 0 | 0 | 0 | *** | 0 |
 ## 1.1 OBJECTIVES 
 | SL.NO | OBJECTIVES |
 |--|--|
-| 1 | PORTABLE |
-| 2 | SEMI AUTOMATIC |
-| 3 | ELECTRICITY |
-| 4 | AS LIGHT AS POSSIBLE |
+| 1 | portable |
+| 2 | semi automatic |
+| 3 | electricity |
+| 4 | as light as possible |
  
 ## 1.2 CONSTRAINTS
 | SL.NO | CONSTRAINTS |
 |--|--|
-| 1 | MIN 4 BOTTLES |
-| 2 | MATERIALS AVAILABLE IN LAB |
-| 3 | 500 ML BOTTLE | 
-| 4 | L-2,B-1.5,H-15 (FT) |
-| 5 | 4000RS |
+| 1 | min 4 bottles |
+| 2 | materials available in lab |
+| 3 | 500 ml bottle | 
+| 4 | l-2,b-1.5,h-15 (ft) |
+| 5 | 4000rs |
 
 ## 1.3 FUNCTIONS 
 | SL.NO | FUNCTIONS |
 |--|--|
-| 1 | INDICATION OF CAPPING |
-| 2 | IDENTIFYING THE BOTTLE |
-| 3 | IDENTIFYING THE LOWERING PROCESS |
-| 4 | INDICATION OF THE COMPLETION OF THE PROCESS |
+| 1 | indication of capping |
+| 2 | identifying the bottle |
+| 3 | identifying the lowering process |
+| 4 | indication of the completion of the process |
 
  ###  PROBLEM DEFINITION 
  
-THE MACHINE SHOULD BE PORTABLE, SHOULD WORK SEMI AUTOMATICALLY WITH ELECTRICITY AND ALSO SHOULD BE AS LIGHT AS POSSIBLE AND IT SHOULD BE USED AT HOME, THE MACHINE SHOULD CAP ONLY ONE TYPE OF BOTTLE. THE MACHINE SHOULD CAP 4 BOTTLES PER MIN, THE MATERIALS OF THE MACHINE SHOULD BE USED FROM THE THINKERING LAB ONLY.
-THE SIZE OF THE BOTTLE SHOULD BE 500 ML AND SIZE OF THE MACHINE SHOULD BE 2,1.5,1.5(FT) AND THE BUDGET OF THE MACHINE IS 4000 RS. THE MACHINE SHOULD INDICATE THE PROCESS BY GIVING A BEEP SOUND AND LED LIGHT. 
-
+The machine should be portable, should work semi automatically with electricity and also should be as light as possible and it should be used at home, the machine should cap only one type of bottle. The machine should cap 4 bottles per min, the materials of the machine should be used from the thinkering lab only.
+The size of the bottle should be 500 ml and size of the machine should be 2,1.5,1.5(ft) and the budget of the machine is 4000 rs. The machine should indicate the process by giving a beep sound and led light. 
 
 
 
