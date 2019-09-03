@@ -20,6 +20,7 @@
 | 17 | power consumption should be low , medium or high? | medium | o |
 | 18 | Maintenance | low maintenance| o |
 | 19 | accessable with cellphone or no | yes, accessable | f |
+| 20 | machine should work without damaging raw materials | zero damage level of products | o |
  ## PCC (PAIR WISE COMPARISON CHART )
 | Goals | durability | affordable | safety | user friendly | score |
 |--|--|--|--|--|--|
@@ -36,6 +37,7 @@
 | 4 | as light as possible |
 | 5 | medium power consumption |
 | 6 | low maintenance |
+| 7 | zero damage level of products |
 ## 1.2 CONSTRAINTS
 | SL.NO | CONSTRAINTS |
 |--|--|
