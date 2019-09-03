@@ -49,6 +49,7 @@ Changeover on the capping machine will normally consist of simple hand adjustmen
 # AUTOMATIC
 ![](https://5.imimg.com/data5/MH/TY/MY-43880188/bottle-capping-machine-500x500.jpg)
 
+## Usage and features of bottle capping machine
  Automatic capping machines are used in the food and beverage industry, chemical industry, e-liquid industry, pharmaceutical industry, and countless others. The Auto-Mate applies plastic and metal threaded caps onto plastic, glass and metal containers. It applies a multitude of cap styles including dropper caps, yorker caps, chubby gorilla caps, unicorn caps, tamper evident caps, push-pull caps, sports caps and many more.
 
 # Features
