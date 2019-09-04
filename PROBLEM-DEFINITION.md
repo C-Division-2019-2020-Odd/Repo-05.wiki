@@ -21,9 +21,9 @@
 | Goals | durability | affordable | safety | user friendly | score |
 |--|--|--|--|--|--|
 | durability | *** | 1 | 1 | 0 | 2 | 
-| affordable | 0 | *** | 1 | 1 | 2 |
-| safety | 0 | 0 | *** | 0 | 1 | 1 | 
-| user friendly | 0 | 0 | 0 | *** | 0 |
+| affordable | 0 | *** | 0 | 0 | 0 |
+| safety | 0 | 1 | *** | 0 | 1 | 2 | 
+| user friendly | 0 | 0 | 1 | *** | 1 |
 ## 1.1 OBJECTIVES 
 | SL.NO | OBJECTIVES |
 |--|--|
