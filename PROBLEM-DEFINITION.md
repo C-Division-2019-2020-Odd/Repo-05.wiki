@@ -32,8 +32,7 @@
 | 3 | Electricity |
 | 4 | As light as possible |
 | 5 | Medium power consumption |
-| 6 | Low maintenance |
-| 7 | Zero damage level of products |
+
 ## 1.2 CONSTRAINTS
 | SL.NO | CONSTRAINTS |
 |--|--|
@@ -50,8 +49,7 @@
 | 2 | Identifying the bottle |
 | 3 | Indication the lowering process |
 | 4 | Indication of the completion of the process |
-| 5 | Low noise |
-| 6 | Cellphone accessable |
+
 
  ###  PROBLEM DEFINITION 
  
