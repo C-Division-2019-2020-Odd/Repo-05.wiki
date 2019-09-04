@@ -1,44 +1,44 @@
  # CASE STUDY
 | SR.NO | QUESTIONS | ANSWERS | O/F/C |
 |--|--|--|--|
-| 1 | portable or table mounted | portable | o |
-| 2 | what kind of materials should be used | materials available in the lab provided | c |
-| 3 | machine should be automatic semi-automatic or manual | semi automatic | o |
-| 4 | time duration for preparing the machine | within 2 months | c |
-| 5 | what should be the size of the machine | l-2 ft,b-1.5 ft,h-1.5 ft | c |
-| 6 | how many bottles should capped per minute | maximum bottles per min  | o |
-| 7 | what should be the size of the bottle | 500 ml | c |
-| 8 | should the machine indicate the process | yes | f |
-| 9 | should the machine work on electricity or battery | electricity | o |
-| 10 | what should be the weight of the machine | as light as possible | o |
-| 11 | what should be the budget of the machine | 4000 rs | c |
-| 12 | how many types of bottle caps with respect to size | one | c |
-| 13 | in what kind of places can the machine be used | home | o |
-| 14 | fiber  body or metal body | fiber body | o |
-| 15 | what should be the durability | min of 3 hrs | c | 
+| 1 | Portable or table mounted | portable | o |
+| 2 | What kind of materials should be used | materials available in the lab provided | c |
+| 3 | Machine should be automatic semi-automatic or manual | semi automatic | o |
+| 4 | Time duration for preparing the machine | within 2 months | c |
+| 5 | What should be the size of the machine | l-2 ft,b-1.5 ft,h-1.5 ft | c |
+| 6 | How many bottles should capped per minute | maximum bottles per min  | o |
+| 7 | What should be the size of the bottle | 500 ml | c |
+| 8 | Should the machine indicate the process | yes | f |
+| 9 | Should the machine work on electricity or battery | electricity | o |
+| 10 | What should be the weight of the machine | as light as possible | o |
+| 11 | What should be the budget of the machine | 4000 rs | c |
+| 12 | How many types of bottle caps with respect to size | one | c |
+| 13 | In what kind of places can the machine be used | home | o |
+| 14 | Fiber  body or metal body | fiber body | o |
+| 15 | What should be the durability | min of 3 hrs | c | 
 
  ## PCC (PAIR WISE COMPARISON CHART )
 | Goals | durability | affordable | safety | user friendly | score |
 |--|--|--|--|--|--|
-| durability | *** | 1 |  1 | 1 | 3 | 
+| durability | *** | 1 | 1 | 0 | 2 | 
 | affordable | 0 | *** | 1 | 1 | 2 |
 | safety | 0 | 0 | *** | 0 | 1 | 1 | 
 | user friendly | 0 | 0 | 0 | *** | 0 |
 ## 1.1 OBJECTIVES 
 | SL.NO | OBJECTIVES |
 |--|--|
-| 1 | portable |
-| 2 | semi automatic |
-| 3 | electricity |
-| 4 | as light as possible |
-| 5 | medium power consumption |
-| 6 | low maintenance |
-| 7 | zero damage level of products |
+| 1 | Portable |
+| 2 | Semi automatic |
+| 3 | Electricity |
+| 4 | As light as possible |
+| 5 | Medium power consumption |
+| 6 | Low maintenance |
+| 7 | Zero damage level of products |
 ## 1.2 CONSTRAINTS
 | SL.NO | CONSTRAINTS |
 |--|--|
-| 1 | min 4 bottles |
-| 2 | materials available in lab |
+| 1 | Min 4 bottles |
+| 2 | Materials available in lab |
 | 3 | 500 ml bottle | 
 | 4 | L-2,B-1.5,H-15 (ft) |
 | 5 | 4000rs |
@@ -46,12 +46,12 @@
 ## 1.3 FUNCTIONS 
 | SL.NO | FUNCTIONS |
 |--|--|
-| 1 | indication of capping |
-| 2 | identifying the bottle |
-| 3 | indication the lowering process |
-| 4 | indication of the completion of the process |
-| 5 | low noise |
-| 6 | cellphone accessable |
+| 1 | Indication of capping |
+| 2 | Identifying the bottle |
+| 3 | Indication the lowering process |
+| 4 | Indication of the completion of the process |
+| 5 | Low noise |
+| 6 | Cellphone accessable |
 
  ###  PROBLEM DEFINITION 
  
