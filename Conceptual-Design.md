@@ -6,4 +6,5 @@
 
 *Inputs can be given in the form of*  **Data, Materials, Energy.**
 
-| Sl.No | INPUTS |
+|  Sl.No |  INPUTS  |
+| 01 | Electrical energy |
