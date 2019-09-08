@@ -34,5 +34,8 @@
 | 02 | Storing Caps |
 | 03 | Receiving Program Command from Arduino |
 | 04 | Conveyor Belt takes Bottles to Capping section |
-| 05 | Bottle gets Capped |
-| 06 | Conveyor Belt moves forward ||||||||
+| 05 | Sensor senses bottle and Bottle gets Capped |
+| 06 | Conveyor Belt moves forward to deliver Capped Bottle |
+| 07 | LED indication gives completion of capping |
+| 08 | Simultaneously Beep sound appears after completion of capping |
+
