@@ -39,3 +39,19 @@
 | 07 | LED indication gives completion of capping |
 | 08 | Simultaneously Beep sound appears after completion of capping |
 
+
+# User Machine Interaction
+
+| Sl.no | User Action | Sl.no | Machine Behaviour |
+|--|--|--|--|
+| 01 | Switching on the Machine |
+| 02 | Placing the Bottle on conveyor belt |  |  |  |
+|  |  | 03 | Sensor senses and conveyor belt takes bottle to capping section |
+|  |  | 04 | Checks the availability of caps |
+|  |  | 05 | Sensor senses the Bottle placed on belt |
+|  |  | 06 | Cap gets arranged at the mouth of bottle |
+|  |  | 07 | Motor Rotates the cap at the mouth of bottle |
+|  |  | 08 | Bottle gets capped and conveyor belt moves forward from capping section |
+|  |  | 09 | Capped Bottle is now at withdrawl section |
+|  |  | 10 | Simultaneous LED indication and Beep sound appears after completion of capping |
+| 11 | Person collects the Capped Bottle |  |  |
