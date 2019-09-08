@@ -23,3 +23,16 @@
 | 02 | Capped Bottles |
 | 03 | LED indication |
 | 04 | Beep sound |
+
+
+# Functional Decomposition
+
+
+| Sl.no | |
+|--|--|
+| 01 | Providing Electrical Energy |
+| 02 | Storing Caps |
+| 03 | Receiving Program Command from Arduino |
+| 04 | Conveyor Belt takes Bottles to Capping section |
+| 05 | Bottle gets Capped |
+| 06 | Conveyor Belt moves forward ||||||||
