@@ -13,3 +13,13 @@
 | 03 | Arduino Program Command|
 | 04 | Caps |
 | 05 | Bottles |
+
+
+*Outputs can be in the form of* **Data, Materials and Energy**
+
+| Sl.no | OUTPUTS |
+|--|--|
+| 01 | Sound |
+| 02 | Capped Bottles |
+| 03 | LED indication |
+| 04 | Beep sound |
