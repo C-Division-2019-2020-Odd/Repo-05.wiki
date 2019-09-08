@@ -7,4 +7,9 @@
 *Inputs can be given in the form of*  **Data, Materials, Energy.**
 
 |  Sl.No |  INPUTS  |
+|--|--|
 | 01 | Electrical energy |
+| 02 | Switch |
+| 03 | Arduino Program Command|
+| 04 | Caps |
+| 05 | Bottles |
