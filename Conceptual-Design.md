@@ -43,6 +43,9 @@
 | 08 | Simultaneously Beep sound appears after completion of capping |
 
 
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Functional%20Decomp.jpg)
+
+
 # User Machine Interaction
 
 | Sl.no | User Action | Sl.no | Machine Behaviour |
