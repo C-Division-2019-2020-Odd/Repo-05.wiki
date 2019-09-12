@@ -2,7 +2,7 @@
 
 **Black box is hypothetical box that shows only the Input (Data, Materials and Energy) and Output**
 
-![Black Box](https://images.app.goo.gl/pHssbat8KmqJ4SFb9)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/images.png)
 
 *Inputs can be given in the form of*  **Data, Materials, Energy.**
 
