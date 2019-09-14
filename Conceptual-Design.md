@@ -61,3 +61,4 @@
 |  |  | 09 | Capped Bottle is now at withdrawl section |
 |  |  | 10 | Simultaneous LED indication and Beep sound appears after completion of capping |
 | 11 | Person collects the Capped Bottle |  |  |
+https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Presentation1.jpg
