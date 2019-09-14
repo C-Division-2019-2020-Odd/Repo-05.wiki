@@ -92,8 +92,29 @@
 |--|
  ###  PROBLEM DEFINITION 
  
-The machine should be portable, should work semi automatically with electricity and also should be as light as possible and it should be used at home, the machine should cap only one type of bottle. The machine should cap 4 bottles per min, the materials of the machine should be used from the thinkering lab only.
-The size of the bottle should be 500 ml and size of the machine should be 2,1.5,1.5(ft) and the budget of the machine is 4000 rs. The machine should indicate the process by giving a beep sound and led light. 
+The machine should be **Portable** and  should work **Semi-automatically**.
+
+Machine should work on **electricity** and the Machine being Portable it also should be **as light as possible**.
+
+The machine should also be used at home and the machine should be able to identify abd cap the 
+Bottles of only one type.
+
+ The machine should cap **4 bottles per minute**.
+ The materials used to make the machine should be used from the **thinkering lab** only.
+
+The size of the bottle should be 500 ml so that it can cap only one type of Bottle. 
+
+The **dimensions** of the machine should be **2 ft ,1.5 ft ,1.5 ft**.
+
+The machine should be able to **indicate the capping process**.
+
+ Machine should be able to **identify the type of Bottle** placed for Capping.
+
+ Machine should **indicate the lowering process** during Capping.
+
+The machine should **indicate the completion process** of Bottle Capping.
+
+ The machine should be made within the  **budget of Rs.4000**.
 
 
 
