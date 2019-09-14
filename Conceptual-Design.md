@@ -40,10 +40,8 @@
 | 05 | Sensor senses bottle and Bottle gets Capped |
 | 06 | Conveyor Belt moves forward to deliver Capped Bottle |
 | 07 | LED indication gives completion of capping |
-| 08 | Simultaneously Beep sound appears after completion of capping |
+| 08 | Completion process |
 
-
-![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Functional%20Decomp.jpg)
 
 
 # User Machine Interaction
@@ -59,6 +57,5 @@
 |  |  | 07 | Motor Rotates the cap at the mouth of bottle |
 |  |  | 08 | Bottle gets capped and conveyor belt moves forward from capping section |
 |  |  | 09 | Capped Bottle is now at withdrawl section |
-|  |  | 10 | Simultaneous LED indication and Beep sound appears after completion of capping |
+|  |  | 10 | Completion process |
 | 11 | Person collects the Capped Bottle |  |  |
-https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Presentation1.jpg
