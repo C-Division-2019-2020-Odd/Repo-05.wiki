@@ -33,14 +33,42 @@
 | 4 | As light as possible |
 | 5 | Medium power consumption |
 
-## 1.2 CONSTRAINTS
+| Bottle capping machine should be Portable and Semi-automatic |
+|--|
+
+
+| The Machine should run on electric power |
+|--|
+
+| As the Machine being Portable , the weight of the Machine should be as light as possible |
+|--|
+
+| With concern to nature the Machine should consume less amount of electric power |
+|--|
+
+
+# 1.2 CONSTRAINTS
 | SL.NO | CONSTRAINTS |
 |--|--|
 | 1 | Min 4 bottles |
 | 2 | Materials available in lab |
 | 3 | 500 ml bottle | 
-| 4 | L-2,B-1.5,H-15 (ft) |
+| 4 | L-2,B-1.5,H-1.5 (ft) |
 | 5 | 4000rs |
+
+
+| The machine should cap minimum of 4 bottles per minute |
+|--|
+
+
+| The machine should be made within the materials available in the lab |
+|--|
+
+| Machine should cap the Bottles of 500 ml capacity |
+|--|
+
+| The machine should be made within the dimensions of Length , Breadth and Height of 2 ft , 1.5 ft and 1.5 ft respectively |
+|--|
 
 ## 1.3 FUNCTIONS 
 | SL.NO | FUNCTIONS |
@@ -51,6 +79,17 @@
 | 4 | Indication of the completion of the process |
 
 
+| The machine should be able to indicate the Capping process |
+|--|
+
+| Machine should be able to identify the type of Bottle placed for Capping |
+|--|
+
+| Machine should indicate the lowering process during Capping |
+|--|
+
+| The machine should indicate the completion process of Bottle Capping |
+|--|
  ###  PROBLEM DEFINITION 
  
 The machine should be portable, should work semi automatically with electricity and also should be as light as possible and it should be used at home, the machine should cap only one type of bottle. The machine should cap 4 bottles per min, the materials of the machine should be used from the thinkering lab only.
