@@ -73,9 +73,9 @@
 ## 1.3 FUNCTIONS 
 | SL.NO | FUNCTIONS |
 |--|--|
-| 1 | Indication of capping |
+| 1 | Indication of lowering process |
 | 2 | Identifying the bottle |
-| 3 | Indication the lowering process |
+| 3 | Indication of Capping |
 | 4 | Indication of the completion of the process |
 
 
