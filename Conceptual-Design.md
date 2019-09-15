@@ -31,9 +31,8 @@
 |  |  | 05| Cap gets arranged at the mouth of bottle |
 |  |  | 06| Rotates the cap at the mouth of bottle |
 |  |  | 07 | Bottle gets capped |
-|  |  | 08 | Capped Bottle is now at withdrawl section |
-|  |  | 09 | Completion process |
-| 10 | Person collects the Capped Bottle |  |  |
+|  |  | 08 | Completion process |
+| 09 | Person collects the Capped Bottle |  |  |
 
 # 4 Different concepts
 1.
