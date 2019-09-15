@@ -61,5 +61,8 @@
 | 11 | Person collects the Capped Bottle |  |  |
 
 # 4 Different concepts
-
+1.
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/IMG20190915143205.jpg)
+
+2.
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/IMG_20190915_143226.jpg)
