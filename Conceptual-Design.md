@@ -26,7 +26,7 @@
 
 
 
-# User Machine Interaction
+# User Action and Machine Behavior Table
 
 | Sl.no | User Action | Sl.no | Machine Behaviour |
 |--|--|--|--|
@@ -47,6 +47,9 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Glass%20box.jpg)
 
 
+# MORPHOLOGICAL CHART
+
+
 
 # 4 Different concepts
 1.
@@ -56,4 +59,3 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/IMG_20190915_143226.jpg)
 
 
-# MORPHOLOGICAL CHART
