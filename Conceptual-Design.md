@@ -40,6 +40,14 @@
 |  |  | 08 | Completion process |
 | 09 | Person collects the Capped Bottle |  |  |
 
+
+# Glass Box
+
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Glass%20box.jpg)
+
+
+
 # 4 Different concepts
 1.
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/IMG20190915143205.jpg)
