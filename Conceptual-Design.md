@@ -73,3 +73,15 @@
 3.                               ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/aa4db912-db29-4174-8b9d-a19755f1ab54.jfif)
 
 4.
+
+
+# Motor Sizing
+Number of motors used in our Bottle Capping Machine are listed below :-
+
+|So.no|No.of motors used|Position if motors|Kind of motor needed|
+|--|--|--|--|
+| 01 | 1 | Capper| DC/Stepper | |
+| 02 | 1 | Bottle Platform |  DC/Stepper |
+| 03 | 1 | Cap placer | DC/Stepper |
+| 04 |  | | |
+||||||||
