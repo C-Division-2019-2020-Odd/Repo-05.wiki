@@ -1,12 +1,27 @@
+# Assign Weight
+
+| Objectives | Weight | 
+| -- | -- |
+| Portability | 6 |
+| Safety | 8 |
+| Indication | 5 |
+| Weight | 4 |
+| Cost | 7 | 
+| | | | 
+|||||||||||\\
+
+
+
 # Pug Chart
 | Objectives | Idea 1 | Idea 2 | Idea 3 | Idea 4 |
 |--|--|--|--|--|
-| Portability |  ++ | + | + | Datum |
+| Portability |  -- | + | + | Datum |
 | Indication | -- | + | - |Datum |
 |  Weight | ++ | - | -- |Datum |
-| Display | -- | + |- |Datum |
+| Safety | ++ | + |- |Datum |
 | Cost | ++ | - | + |Datum |
-| + Score| | | | | 
-| - Score | | | | | 
-| Total | | | | | 
-| | | | | |
+| + Score| 34 |  | | | 
+| - Score | 22 | | | | 
+| Total | 08 |  | | | 
+
+
