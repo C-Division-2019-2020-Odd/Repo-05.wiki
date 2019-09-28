@@ -6,7 +6,7 @@
 | Safety | 8 |
 | Indication | 5 |
 | Weight | 4 |
-| Cost | 7 | 
+| Cost | 3 | 
 | | | | 
 |||||||||||\\
 
