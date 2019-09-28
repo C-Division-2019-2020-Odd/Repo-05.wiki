@@ -7,8 +7,6 @@
 | Indication | 5 |
 | Weight | 4 |
 | Cost | 3 | 
-| | | | 
-|||||||||||\\
 
 
 
