@@ -3,7 +3,7 @@
 **Black box is hypothetical box that shows only the Input (Data, Materials and Energy) and Output**
 
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/BLACK%20BOX.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/BLACBOX.jpg)
 
 
 # Functional Decomposition
@@ -22,7 +22,7 @@
 # Functional Tree
 
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Functinal%20tree.jpg)
+
 
 
 
