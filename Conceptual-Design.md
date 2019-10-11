@@ -85,8 +85,8 @@ Number of motors used in our Bottle Capping Machine are listed below :-
 | 02 | 1 | Bottle Platform |  DC/Stepper |
 | 03 | 1 | Cap placer | DC/Stepper |
 | 04 |  | | |
-||||||||
 
+# SUBSYSTEMS
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Untitled.jpg)# Assign Weight
 
