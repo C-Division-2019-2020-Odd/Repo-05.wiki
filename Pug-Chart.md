@@ -19,4 +19,21 @@
 | | Weight | Datum | It is very light weight | |
 | | Safety | Datum | It is safe to handle |
 | | Cost | Datum | It costs less | |
-| | ||||||||||||||||||||||||||||||
+| Concept 2 |
+| | Portability | + | It is little portable | 
+| | Indication | + | It dispenses after capping | |
+| | Weight | -- | It is heavily weighted | |
+| | Safety | + | It is safe to handle |
+| | Cost | + | It costs less | |
+| Concept 3 |
+| | Portability | + | It is very much portable | 
+| | Indication | - | It doesn't have any indicator | |
+| | Weight | -- | It is heavily weighted | |
+| | Safety | + | It is safe to handle |
+| | Cost | + | It costs less | |
+| Concept 4 |
+| | Portability | - | It is not portable | 
+| | Indication | - | It doesn't have any indicator | |
+| | Weight | - | It is moderately weighted | |
+| | Safety | + | It is safe to handle |
+| | Cost | + | It costs less | |
