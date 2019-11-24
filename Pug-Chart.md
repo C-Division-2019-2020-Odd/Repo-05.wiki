@@ -1,3 +1,12 @@
+# Weight assignment 
+| Objectives | Weight | 
+| -- | -- |
+| Portability | 6 |
+| Safety | 8 |
+| Indication | 5 |
+| Weight | 4 |
+| Cost | 3 | 
+
 # Pug Chart
 | Objectives | Idea 1 | Idea 2 | Idea 3 | Idea  4 |
 |--|--|--|--|--|
