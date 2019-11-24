@@ -92,13 +92,6 @@ Number of motors used in our Bottle Capping Machine are listed below :-
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Untitled.jpg)# Assign Weight
 
-| Objectives | Weight | 
-| -- | -- |
-| Portability | 6 |
-| Safety | 8 |
-| Indication | 5 |
-| Weight | 4 |
-| Cost | 3 | 
 
 
 
