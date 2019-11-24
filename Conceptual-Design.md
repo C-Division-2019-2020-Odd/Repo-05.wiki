@@ -40,6 +40,9 @@
 |  |  | 08 | Completion process |
 | 09 | Person collects the Capped Bottle |  |  |
 
+# Component Hierarchy
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/0000001.jpg)
 
 # Glass Box
 
