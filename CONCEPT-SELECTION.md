@@ -46,3 +46,5 @@
 | | Weight | - | It is moderately weighted | |
 | | Safety | + | It is safe to handle |
 | | Cost | + | It costs less | |
+
+## SELECTED DESIGN
