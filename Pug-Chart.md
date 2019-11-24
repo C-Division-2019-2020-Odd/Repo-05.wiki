@@ -14,9 +14,9 @@
 | Design Idea No. | Objective | Score Given | Justification |
 |--|--|--|--|
 | Concept 1|
-| | Portability | Datum | It can  | |
-| | Induction | Datum | | |
-| | Weight | Datum | | |
-| | Safety | | |
-| | Cost | Datum | | |
+| | Portability | Datum | It is not so portable | 
+| | Indication | Datum | It doesn't have any indicator | |
+| | Weight | Datum | It is very light weight | |
+| | Safety | Datum | It is safe to handle |
+| | Cost | Datum | It costs less | |
 | | ||||||||||||||||||||||||||||||
