@@ -9,8 +9,8 @@
  
 ## Bill of Materials
 
-| Sl.no | Sprint No | Date | Name of the Component | Specification and Quantity | Student Sign | Sign of Guide| Sigh of the Staff |
-|--|--|--|--|--|--|--|--|
+| Sl.no | Sprint No | Date | Name of the Component | Specification and Quantity |
+|--|--|--|--|--|
 | 1 | 1 |  |  |  |  |  |  |
 | 2 | 1 |  |  |  |  |  |  |
 | 3 | 1 |  |  |  |  |  |  |
