@@ -9,17 +9,25 @@
  
 ## Bill of Materials
 
-| Sl.no | Sprint No | Date | Name of the Component | Specification | Quantity |
-|--|--|--|--|--|
-| 1 | 1 | 14-11-2019 | Sturd | 8mm | 30cm |  |  |
-| 2 | 1 | 14-11-2019 | 12mm Foam Sheet | 15x15cm |  |  |  |
-| 3 | 1 | 14-11-2019 | Acrylic Sheet |  |  |  |  |
-| 4 | 1 | 14-11-2019 |  |  |  |  |  |
-| 5 | 1 | 14-11-2019 |  |  |  |  |  |
-| 6 | 1 | 14-11-2019 |  |  |  |  |  |
-| 7 | 1 | 14-11-2019 |  |  |  |  |  |
-| 8 |  |  |  |  |  |  |  |
-| 9 |  |  |  |  |  |  |  |
-| 10 |  |  |  |  |  |  |  |
-| 11 |  |  |  |  |  |  |  |
-||||||||||||||||||||||||||||| 
+| Sl.no | Sprint No |   Date   | Name of the Component | Specification | Quantity  Required |
+|--|--|--|--|--|--|
+| 1 | 1 | 14-11-2019 | Sturd | T=8mm L=30cm | 1 |  |
+| 2 | 1 | 14-11-2019 | Foam Sheet | T=12mm Dim=15x15cm | 1 |  |  |
+| 3 | 1 | 14-11-2019 | Foam Sheet | T=8mm Dim=15x8cm | 1 |  |  |
+| 4 | 1 | 14-11-2019 | Acrylic Sheet | T=4mm Dim=15x15cm| 2 |  |  |
+| 5 | 1 | 14-11-2019 | Hollow Aluminium Rod | T=15mm L=50cm | 1 |  |  |
+| 6 | 1 | 14-11-2019 | Aluminium Rod | 12mm | 1 |  |  |
+| 7 | 1 | 14-11-2019 | Nylon Rod | T=20mm L=4cm | 2 |  |  |
+| 8 | 2 | 18-11-2019 | Nylon Rod | T=25mm L=5cm | 2 |  |  |
+| 9 | 2 | 18-11-2019 | Aluminium Channel | 3mm | 10x4cm | 1 |  |  |
+| 10 | 2 | 18-11-2019 | Nylon Rod | 16mm | 10cm | 1 |  |  |
+| 11 | 2 |18-11-2019 | Foam Sheet | T=5mm Dim=25x50cm | 1 |  |  |  |
+| 12 | 2 |18-11-2019 | L-Clamp | 2mm | 2| |
+| 13 | 2 |21-11-2019 | Aluminium C-Channel | 40cm | 1 |
+| 14 | 3 |21-11-2019 | Nuts | | |
+| 15 | 3 |21-11-2019 | Bolts | | |
+| 16 | 3 |21-11-2019 | Rubber Tube | | |
+| 17 | 3 |21-11-2019 | | | |
+| 18 | 3 |21-11-2019 | | | |
+| 19 | 3 |21-11-2019 | | | | 
+||||||||||||||||| 
