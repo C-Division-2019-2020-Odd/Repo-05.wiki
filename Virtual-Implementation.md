@@ -13,6 +13,10 @@
 ## 2.
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Motor%202.png)
 
+## Circuit Diagram of Model
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/Motor%203.png)
+
 
  
 ## Bill of Materials
@@ -27,8 +31,8 @@
 | 6 | 1 | 14-11-2019 | Aluminium Rod | 12mm | 1 |  |  |
 | 7 | 1 | 14-11-2019 | Nylon Rod | T=20mm L=4cm | 2 |  |  |
 | 8 | 2 | 18-11-2019 | Nylon Rod | T=25mm L=5cm | 2 |  |  |
-| 9 | 2 | 18-11-2019 | Aluminium Channel | 3mm | 10x4cm | 1 |  |  |
-| 10 | 2 | 18-11-2019 | Nylon Rod | 16mm | 10cm | 1 |  |  |
+| 9 | 2 | 18-11-2019 | Aluminium Channel | T=3mm Dim=10x4cm | 1 | 1 |  |  |
+| 10 | 2 | 18-11-2019 | Nylon Rod | T=16mm L=10cm | 1 | 1 |  |  |
 | 11 | 2 |18-11-2019 | Foam Sheet | T=5mm Dim=25x50cm | 1 |  |  |  |
 | 12 | 2 |18-11-2019 | L-Clamp | 2mm | 2| |
 | 13 | 2 |21-11-2019 | Aluminium C-Channel | 40cm | 1 |
