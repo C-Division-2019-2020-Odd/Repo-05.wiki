@@ -1,5 +1,7 @@
 # 3D MODEL
 ### Sub-System 01
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/1.jpeg)
  
 ### Sub-System 02
 
