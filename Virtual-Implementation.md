@@ -1,11 +1,11 @@
 # 3D MODEL
-### Sub-System 01
+### Part 1
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/1.jpeg)
  
-### Sub-System 02
+### Assembly
 
-### Sub-System 03
+![](https://github.com/C-Division-2019-2020-Odd/Repo-05/blob/master/2.jpeg)
 
 
 # Circuit Diagram
